@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Android 12+ shows a system splash before the app starts. It uses the Life XP icon artwork
+         on the same lavender as the icon background. -->
+    <style name="Theme.LifeXP" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FFF5F5F9</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground">#FFF5F5F9</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#FFEFEBFB</item>
+    </style>
+</resources>

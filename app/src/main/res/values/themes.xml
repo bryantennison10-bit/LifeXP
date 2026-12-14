@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Matches the app's default light background, so there is no dark or white flash before Compose draws -->
+    <style name="Theme.LifeXP" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FFF5F5F9</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
